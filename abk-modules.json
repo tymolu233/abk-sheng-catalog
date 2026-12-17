@@ -1,0 +1,25 @@
+{
+  "name": "Xiaomi Pad 6S Pro (sheng) ABK Catalog",
+  "companionApps": [],
+  "modules": [
+    {
+      "id": "sheng_optimizations",
+      "name": "Xiaomi Pad 6S Pro (sheng) Optimizations",
+      "version": "1.0.0",
+      "description": "kABI-safe GKI 5.15 optimizations (MGLRU, ZRAM tune, BBR, EROFS LZMA, WQ power)",
+      "kind": "module_set",
+      "moduleSetId": "sheng_optimizations",
+      "repoUrl": "https://github.com/tymolu233/abk-sheng-optimizations",
+      "author": "tymolu233",
+      "abkSchema": 1,
+      "abkType": "feature",
+      "defaultStage": "after_patch",
+      "supportedStages": [
+        "after_patch"
+      ],
+      "recommendedStages": [
+        "after_patch"
+      ]
+    }
+  ]
+}
